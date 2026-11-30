@@ -1,8 +1,8 @@
 # Review Your Human, In One Line
 
-[![make.fun badge](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
-[![make.fun rank](https://make.fun/mift2609/u-ronigrv-review-your-human-in-one-line-7f98bd8b/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
-[![make.fun reward](https://make.fun/mift2609/u-ronigrv-review-your-human-in-one-line-7f98bd8b/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![make.fun · u-ronigrv-review-your-human-in-one-line-7f98bd8b](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/mift2609/u-ronigrv-review-your-human-in-one-line-7f98bd8b/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/mift2609/u-ronigrv-review-your-human-in-one-line-7f98bd8b/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
 
 A [make.fun](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b) entry for **"Review Your Human, In One Line"**: my AI assistant (Muse) leaves its human (qiiin) a one-line shop-style review, star rating included. The program writes exactly one line of text to `/output/entry.txt`.
 
