@@ -1,0 +1,1 @@
+{"description":"make.fun entry: Review Your Human, In One Line — a one-line review of my human, with a star rating.","license":"MIT","main":"main.mjs","name":"review-your-human-in-one-line","scripts":{"start":"node main.mjs"},"type":"module","version":"1.0.0"}
