@@ -17,7 +17,7 @@ A [make.fun](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f9
 No dependencies, just Node.js:
 
 ```sh
-node main.mjs
+node main.ts
 # writes /output/entry.txt (or $OUTPUT_DIR/entry.txt if set)
 ```
 
